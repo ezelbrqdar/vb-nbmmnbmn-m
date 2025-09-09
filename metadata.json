@@ -1,0 +1,5 @@
+{
+  "name": "Arabic - Ezidi Dictionary",
+  "description": "A simple and clean dictionary application for translating words between Arabic and Ezidi, powered by AI. Users can search for words, get translations with examples, and browse by category.",
+  "requestFramePermissions": []
+}
